@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/banner.svg?v=2" alt="Ella · web developer in training" width="100%">
+<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/banner.png?v=3" alt="Ella · web developer in training" width="100%">
 
 <br>
 
 *Pixel art, neon after midnight and a lot of coffee.*
 *I build for the web with **HTML, CSS and JavaScript**, and I like projects with a strong identity.*
 
-<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.svg?v=2" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.png?v=3" alt="" width="100%">
 
-<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/stack.svg?v=2" alt="HTML5, CSS3, JavaScript, Git, GitHub, VS Code" width="620">
+<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/stack.png?v=3" alt="HTML5, CSS3, JavaScript, Git, GitHub, VS Code" width="620">
 
-<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.svg?v=2" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.png?v=3" alt="" width="100%">
 
 ### Featured project
 
 <a href="https://github.com/ellawreen/DAYZERO">
-  <img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/card-dayzero.svg?v=2" alt="DAYZERO: a pixel-art RPG for real life" width="760">
+  <img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/card-dayzero.png?v=3" alt="DAYZERO: a pixel-art RPG for real life" width="760">
 </a>
 
-<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.svg?v=2" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.png?v=3" alt="" width="100%">
 
 </div>
 
@@ -52,7 +52,7 @@ Estou estudando TI e aprendendo a criar para a web. Aprendo construindo e depois
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.svg?v=2" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/ellawreen/ellawreen/main/divider.png?v=3" alt="" width="100%">
 
 <sub>Made with care, neon and too much coffee.</sub>
 
